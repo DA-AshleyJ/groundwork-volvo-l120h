@@ -1,6 +1,6 @@
 # Volvo L120H
 
-Articulated wheel loader for Groundwork. On Steam 0.1.4.10, import the [encrypted Volvo L120H package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-5/volvo-l120h.gwsvehicle) after installing the release key from the author. The Steam 0.1.4.8 shared runtime builds the original release with a 9 m³ bucket.
+Articulated wheel loader for Groundwork. On Steam 0.1.4.10, import the [encrypted Volvo L120H package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-6/volvo-l120h.gwsvehicle) with [Launcher Preview 6 or newer](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest), which includes the release key. The Steam 0.1.4.8 shared runtime builds the original release with a 9 m³ bucket.
 
 [Earlier plain package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/mods-preview-1/Volvo-L120H.gwsvehicle) · [Earlier package scan](https://www.virustotal.com/gui/file/afaf959249e11d3b292e36af6ebabd6221c6d69ff7c6a768511ebf0d6b3c5478) · [Launcher installation guide](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md)
 
