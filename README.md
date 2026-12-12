@@ -1,10 +1,31 @@
 # Volvo L120H
 
-Articulated wheel loader for Groundwork. On Steam 0.1.4.10, import the [encrypted Volvo L120H package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-6/volvo-l120h.gwsvehicle) with [Launcher Preview 6 or newer](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest), which includes the release key. The Steam 0.1.4.8 shared runtime builds the original release with a 9 m³ bucket.
+The L120H is an articulated wheel loader for shifting loose material from a stockpile into a tipper. It steers at the centre joint, so the bucket swings sideways as you turn. Straighten up before you enter the pile.
 
-[Earlier plain package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/mods-preview-1/Volvo-L120H.gwsvehicle) · [Earlier package scan](https://www.virustotal.com/gui/file/afaf959249e11d3b292e36af6ebabd6221c6d69ff7c6a768511ebf0d6b3c5478) · [Launcher installation guide](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md)
+![Volvo L120H carrying material beside a haul road with the lift arms raised](volvo-l120h.jpg)
 
-![Volvo L120H in Groundwork Simulator](volvo-l120h.jpg)
+> Preview 38 changes how the loader plays its engine recordings. Install the matching launcher to get the audio update.
+
+## Install on Windows
+
+Use the [latest launcher](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest) with Steam Groundwork Simulator 0.1.4.10. Select **Volvo L120H** in **GitHub mods** or [download the package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest/download/volvo-l120h.gwsvehicle) and choose **Install from file**. Install the launcher update as well to pick up changes to the vehicle controls and sound.
+
+## Get in the loader
+
+Select **Volvo L120H** in **Play → Session mods** and choose **Play solo**. Order **Volvo L120H** from **Field Journal → Machine Dealer → Machines & Equipment**. Use **Tab** after delivery, **C** to change camera and **F2** to see your controls.
+
+If you're installing the encrypted vehicle file yourself, choose **Install from file** in the launcher and select `volvo-l120h.gwsvehicle`. Keep the package intact.
+
+## Scoop, carry and tip
+
+1. Release the parking brake with **B**. Use **W/S** for forward and reverse, **A/D** to steer and **Space** to brake.
+2. Lower the arms with **I** and press **T** to level the bucket. Use **U** for **Pile only** if you want to leave the ground beneath the pile intact.
+3. Drive into the pile. Curl the bucket back with **J** and lift just clear with **K**. Stop, then release and press **S** again to reverse.
+4. Line up alongside the tipper. Use **K** to lift above the sides and **L** to empty the bucket. Curl back and lower the arms once you're clear.
+
+The sound set covers idle, driving, hydraulic pressure and lift. It includes a Volvo wheel loader recording by straget and effects by Mechanical Wave SFX. [Model and sound credits](#credits)
+
+[All mod guides](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/mods/README.md) · [Launcher setup](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md) · [Project home](https://github.com/DA-AshleyJ/groundwork-mod-launcher)
 
 ## Credits
 
